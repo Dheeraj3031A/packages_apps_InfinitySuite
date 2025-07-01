@@ -1,0 +1,1219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- App-Titel -->
+    <string name="infinity_suite_title" translatable="false">Infinity Suite</string>
+
+    <!-- InfinitySuite -->
+    <string name="text_monet_color">Monet-Farbe</string>
+    <string name="text_wallpapers">Hintergründe</string>
+    <string name="text_theme_packs">Themenpakete</string>
+    <string name="text_lockscreen">Sperrbildschirm</string>
+    <string name="text_statusbar">Statusleiste</string>
+    <string name="text_qs_panel">QS-Panel</string>
+    <string name="text_aod_customization">AOD-Anpassungen</string>
+    <string name="text_buttons">Tasten</string>
+    <string name="text_powermenu">Power-Menü</string>
+    <string name="text_notification">Benachrichtigungen</string>
+    <string name="text_navigation">Navigation</string>
+    <string name="text_miscellaneous">Verschiedenes</string>
+    <string name="text_team">Team</string>
+
+    <!-- Kategorien -->
+    <string name="button_title">Tasten</string>
+    <string name="gestures_title">Gesten</string>
+    <string name="lockscreen_title">Sperrbildschirm</string>
+    <string name="misc_title">Verschiedenes</string>
+    <string name="navbar_title">Navigationsleiste</string>
+    <string name="powermenu_title">Power-Menü</string>
+    <string name="quicksettings_title">Schnelleinstellungen</string>
+    <string name="themes_title">Themen</string>
+    <string name="statusbar_title">Statusleiste</string>
+    <string name="notifications_title">Benachrichtigungen</string>
+    <string name="ambient_text_category_title">AOD-Stil</string>
+    <string name="monet_title">Monet-Einstellungen</string>
+    <string name="fingerprint_category">Fingerabdruck</string>
+
+    <!-- Allgemeine Strings -->
+    <string name="ok">OK</string>
+    <string name="enable">Aktivieren</string>
+    <string name="reset">Zurücksetzen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="save">Speichern</string>
+    <string name="disabled">Deaktiviert</string>
+    
+    <!-- Überschriften -->
+    <string name="notif_title">Benachrichtigungen</string>
+    <string name="power_title">Power-Menü</string>
+    <string name="gesture_title">Gesten</string>
+
+    <!-- Einheiten --> 
+    <string name="unit_seconds">Sekunden</string>
+    <string name="unit_milliseconds">Millisekunden</string>
+    <string name="unit_pixels">dp</string>
+
+    <!-- Team-Info -->
+    <string name="team_title">Über das Team</string>
+    
+    <!-- Team-Strings -->
+    <string name="lead_devs">Leitende Entwickler</string>
+    <string name="honorable_mentions">Besondere Erwähnungen</string>
+    <string name="designers">Projekt-Designer</string>
+    <string name="team_rdx" translatable="false">Subrata Maity (RDx55)</string>
+    <string name="team_tejas" translatable="false">Tejas Singh (tejas101k)</string>
+    <string name="team_abhi" translatable="false">Abhishek Peddada (abhix202)</string>
+    <string name="team_abhi_summary">Projekt-Unterstützer</string>    
+    <string name="team_mahmud_summary">UI/UX-Helfer (Iconify-Besitzer)</string>
+    <string name="team_mahmud" translatable="false">Mahmud0808 (DrDisagree)</string>
+    <string name="team_shantanu" translatable="false">Shantanu (ShantanuPC)</string>
+    <string name="team_dabi" translatable="false">Dabi (Dabiishere)</string>
+    
+    <!-- Unterkategorien -->
+    <string name="general_category">Allgemein</string>
+    <string name="media_category">Medien-Panel</string>
+    <string name="statusbar_icons">Symbole</string>
+    <string name="pocket_category">Tasche</string>
+    <string name="qs_tile_title">QS-Kacheln</string>
+    
+    <!-- Statusleisten-Anpassung -->
+    <string name="statusbar_items_title">Statusleisten-Elemente</string>
+    <string name="statusbar_items_summary">Statusleisten-Elemente anpassen</string>
+          
+    <!-- Navigation -->
+    <string name="system_navigation_summary">Navigationsmenüs konfigurieren</string>
+    
+    <!-- Cursor-Steuerung über Lautstärketasten -->
+    <string name="volbtn_cursor_control_title">Tastaturcursor-Steuerung</string>
+    <string name="volbtn_cursor_control_off">Deaktiviert</string>
+    <string name="volbtn_cursor_control_on">Lauter/Leiser bewegt Cursor links/rechts</string>
+    <string name="volbtn_cursor_control_on_reverse">Lauter/Leiser bewegt Cursor rechts/links</string>
+    
+    <!-- Bluetooth-Batteriestatus -->
+    <string name="bluetooth_battery_title">Bluetooth-Batteriestatus</string>
+    <string name="bluetooth_battery_summary">Batteriestatus für verbundenes Bluetooth-Gerät anzeigen, falls verfügbar</string>
+    
+    <!-- Haptisches Feedback beim Scrollen -->
+    <string name="scroll_fling_haptic_feedback_title">Vibration bei Scrollbewegungen</string>
+    <string name="scroll_fling_haptic_feedback_summary">Bietet haptisches Feedback an Bildschirmrändern beim Scrollen.</string> 
+    
+    <!-- Ladeanimation -->
+    <string name="charging_animation_title">Ladeanimation</string>
+    <string name="charging_animation_summary">Animation anzeigen, wenn das Gerät angeschlossen ist</string>
+
+    <!-- Spoofing -->
+    <string name="spoofing_title">Spoofing</string>
+    <string name="spoofing_title_summary">Als anderes Gerät ausgeben, um Anwendungsfunktionen freizuschalten</string>
+    <string name="all_props_title">Spoof-Optionen aktivieren</string>
+    <string name="all_props_summary">Aktiviert alle Spoof-Optionen innerhalb der PixelProps</string>
+    <string name="google_spoof_title">Google-Apps spoofen</string>
+    <string name="google_spoof_summary">Ausgewählte Google-Apps als Pixel 9 Pro ausgeben</string>
+    <string name="google_spoof_option_disabled">Aktivierung von Google-App-Spoofing ist für aktuelles Gerät nicht erforderlich</string>
+    <string name="gms_spoof_title">GMS-Spoof aktivieren</string>
+    <string name="gms_spoof_summary">Gerät spoofen, um Google Play Attestation zu bestehen</string>
+    <string name="gameprops_title">Höhere FPS in Spielen freischalten</string>
+    <string name="gameprops_summary">Gerätemodell für Spiele als Flaggschiff-Gerät ausgeben</string>
+    <string name="gameprops_load_json_title">Benutzerdefinierte GameProps-JSON-Datei importieren (optional)</string>
+    <string name="gameprops_load_json_summary">Wählen Sie eine benutzerdefinierte GameProps-JSON-Datei, wenn Sie Spiele als gewünschtes Gerätemodell ausgeben möchten</string>
+    <string name="pif_spoofing_title">Benutzerdefinierte PIF-JSON-Datei auswählen</string>
+    <string name="pif_spoofing_summary">Benutzerdefinierte PIF-JSON-Datei für Play-Integrity-Spoofing auswählen</string>
+    <!-- Unbegrenzter Google Fotos-Speicher -->
+    <string name="use_photos_spoof_title">Unbegrenzter Google Fotos-Speicher</string>
+    <string name="use_photos_spoof_summary">Gerät nur für Google Fotos als Pixel XL ausgeben, um unbegrenzten Speicher für Backups zu ermöglichen</string>
+    <string name="use_games_spoof_title">Höhere FPS in Spielen freischalten</string>
+    <string name="use_games_spoof_summary">Gerät für bestimmte Spiele als anderes Modell ausgeben, um höhere FPS zu ermöglichen</string>   
+    <string name="spoof_option_disabled">Deaktivierung von PixelProps-Spoofing wird vom aktuellen Gerät nicht unterstützt</string>
+    <string name="netflix_spoof_title">Netflix-Spoof</string>
+    <string name="netflix_spoof_summary">Gerät für Netflix als anderes Modell ausgeben</string>
+    
+    <!-- Play Integrity Fix JSON Update -->
+    <string name="toast_spoofing_success">pif.json erfolgreich heruntergeladen. Wird als %1$s für Play Integrity ausgegeben.</string>
+    <string name="toast_spoofing_failure">Spoofing der Eigenschaften fehlgeschlagen.</string>
+    <string name="update_pif_json_title">Play Integrity Fix aktualisieren</string>
+    <string name="update_pif_json_summary">PIF-Spoofing-Gerät aktualisieren, erfordert Internetverbindung.</string>
+    <string name="show_pif_properties_title">Play Integrity Fix Eigenschaften</string>
+    <string name="show_pif_properties_summary">Alle aktuell eingestellten PIF-Eigenschaften anzeigen</string>
+    <string name="error_loading_properties">Fehler beim Laden der PIF-Eigenschaften</string>
+    <string name="spoofing_vending_32_title">Playstore als SDK 32 ausgeben</string>
+    <string name="spoofing_vending_32_summary">Playstore als SDK 32 ausgeben, um Legacy-Attestation zu erhalten (Noch experimentell, Playstore-Daten nach Aktivierung nicht löschen)</string>
+    
+    <!-- Tensor-Spoof -->
+    <string name="tensor_spoof_title">Tensor-Funktionen spoofen</string>
+    <string name="tensor_spoof_summary">Tensor/Pixel-Funktionen freischalten</string>
+    <string name="tensor_spoof_option_disabled">Tensor-Funktionen sind auf diesem Gerät immer aktiviert</string>
+    
+    <!-- Ausgewählte App-Spoofing -->
+    <string name="select_apps_to_spoof">Apps zum Spoofen auswählen</string>
+    <string name="app_spoof_selector_title">App-Spoof-Auswahl</string>
+    <string name="search_apps">Apps durchsuchen</string>
+    <string name="app_spoof_selector_summary">Apps auswählen, deren Eigenschaften gespooft werden sollen</string>
+    <string name="toggle_system_apps">System-Apps umschalten</string>
+    <string name="toast_app_spoofing_success_add">%1$s zur Spoof-Liste hinzugefügt.</string>
+    <string name="toast_app_spoofing_success_remove">%1$s aus Spoof-Liste entfernt.</string>
+    <string name="toast_app_spoofing_default_package">Standardpaket kann nicht abgewählt werden.</string>
+    
+    <!-- Unbegrenzte Bildschirmaufnahme -->
+    <string name="miscellaneous_unlimit_screenrecord_title">Unbegrenzte Bildschirmaufnahme</string>
+    <string name="miscellaneous_unlimit_screenrecord_summary">15-GiB-Dateigrößenlimit entfernen\nKann zu größeren als nötigen Ausgabedateien führen</string>
+
+    <!-- Smart Pixels -->
+    <string name="smart_pixels_warning_text">Smart Pixels ist eine stromsparende Funktion. Je nachdem, wie viele Pixel Sie ausschalten, könnte sich die Akkulaufzeit verbessern. Beachten Sie, dass dies in einigen Fällen zu nicht reagierenden Bereichen auf dem Touchscreen führen kann</string>
+    <string name="smart_pixels_title">Smart Pixels</string>
+    <string name="smart_pixels_summary">Akku sparen durch Abschalten überflüssiger Pixel</string>
+    <string name="smart_pixels_enable_title">Smart Pixels aktivieren</string>
+    <string name="smart_pixels_enable_summary">Pixel abschalten, um Stromverbrauch zu reduzieren</string>
+    <string name="smart_pixels_on_power_save_title">Automatisch bei Stromsparmodus aktivieren</string>
+    <string name="smart_pixels_on_power_save_summary">Smart Pixels aktivieren, wenn Stromsparmodus eingeschaltet ist</string>
+    <string name="smart_pixels_percent">Prozentsatz der zu deaktivierenden Pixel</string>
+    <string name="smart_pixels_shift_title">Einbrennschutz</string>
+    <string name="smart_pixels_shift_summary">Verhindert Einbrennen auf OLED-Geräten durch regelmäßiges Verschieben der Pixel</string>
+    
+    <!-- Timeout-Zusammenfassungen -->
+    <string name="custom_timeout_summary_never">Nie</string>
+    <string name="custom_timeout_summary_15secs">15 Sekunden</string>
+    <string name="custom_timeout_summary_30secs">30 Sekunden</string>
+    <string name="custom_timeout_summary_1min">1 Minute</string>
+    <string name="custom_timeout_summary_2mins">2 Minuten</string>
+    <string name="custom_timeout_summary_5mins">5 Minuten</string>
+    <string name="custom_timeout_summary_10mins">10 Minuten</string>
+    <string name="custom_timeout_summary_20mins">20 Minuten</string>
+    <string name="custom_timeout_summary_30mins">30 Minuten</string>
+    <string name="custom_timeout_summary_1hour">1 Stunde</string>
+    <string name="custom_timeout_summary_2hours">2 Stunden</string>
+
+    <!-- Daten-deaktiviert-Symbol -->
+    <string name="data_disabled_icon_title">Daten-deaktiviert-Symbol anzeigen</string>
+    <string name="data_disabled_icon_summary">Ausrufezeichen an der Signalstärke anzeigen, wenn Daten deaktiviert sind</string>
+    
+    <!-- 4G statt LTE -->
+    <string name="status_bar_4g_icon_title">4G-Symbol</string>
+    <string name="status_bar_4g_icon_summary">LTE-Symbol durch 4G ersetzen</string>
+    
+    <!-- 5G-Symbol -->
+    <string name="show_fiveg_icon_summary">5G-Netzwerksymbol anstelle von LTE &amp; 4G erzwingen</string>
+    <string name="show_fiveg_icon_title">5G-Indikator spoofen</string>
+
+    <!-- Roaming-Indikator-Symbol -->
+    <string name="roaming_indicator_icon_title">Roaming-Indikator-Symbol anzeigen</string>
+    <string name="roaming_indicator_icon_summary">Roaming-Indikator über dem Signal-Symbol anzeigen, wenn im Roaming-Modus</string>
+
+    <!-- WiFi-Standard-Symbol -->
+    <string name="wifi_standard_icon_title">WiFi-Standard</string>
+    <string name="wifi_standard_icon_summary">WiFi-Standard neben WiFi-Signal anzeigen</string>
+    
+    <!-- Power-Menü -->
+    <string name="power_menu_title">Power-Menü</string>
+    <string name="power_menu_title_summary">Power-Menü-Einträge anzeigen oder ändern</string>
+    <string name="powermenu_screenshot">Screenshot</string>
+    <string name="powermenu_power">Ausschalten</string>
+    <string name="powermenu_advanced">Erweiterte Neustartoptionen</string>
+    <string name="powermenu_restart">Neustart</string>
+    <string name="powermenu_airplane">Flugmodus</string>
+    <string name="powermenu_settings">Einstellungen</string>
+    <string name="powermenu_lockdown">Sperren</string>
+    <string name="powermenu_soundpanel">Sound-Panel</string>
+    <string name="powermenu_users">Benutzer</string>
+    <string name="powermenu_logout">Abmelden</string>
+    <string name="powermenu_emergency">Notfall</string>
+
+    <!-- Lade-Hintergrund -->
+    <string name="system_charging">System-Ladeoptionen</string>
+    <string name="charging_animation_bg_title">Lade-Hintergrund</string>
+    <string name="charging_animation_bg_summary">Aktivieren, um den Hintergrund der Systemanimation schwarz zu machen</string>
+    
+    <!-- Power-Menü auf gesichertem Sperrbildschirm -->
+    <string name="lockscreen_enable_power_menu_title">Power-Menü auf Sperrbildschirm erlauben</string>
+    <string name="lockscreen_enable_power_menu_summary">Power-Menü auf gesichertem Sperrbildschirm zugänglich machen</string>
+    
+    <!-- Schneller QS-Zugriff -->
+    <string name="qs_quick_pulldown">Schneller QS-Zugriff</string>
+    <string name="quick_pulldown_none">Deaktiviert</string>
+    <string name="quick_pulldown_right">Statusleiste von rechts ziehen</string>
+    <string name="quick_pulldown_left">Statusleiste von links ziehen</string>
+    
+    <!-- Fingerabdruck-Welleneffekt -->
+    <string name="enable_fingerprint_ripple_effect_title">Welleneffekt</string>
+    <string name="enable_fingerprint_ripple_effect_summary">Welleneffekt bei Entsperrung mit Fingerabdruck anzeigen</string>
+    
+    <!-- QS-Zweifarben-Hintergrund -->
+    <string name="qs_dual_tone_title">QS-Zweifarben</string>
+    <string name="qs_dual_tone_summary">Zweifarbigen Hintergrund verwenden</string>
+    
+    <!-- Monet-Engine -->
+    <string name="monet_engine_custom_color_title">Akzentfarbe</string>
+    <string name="monet_engine_custom_color_summary">Benutzerdefinierte Farbe für Akzente wählen</string>
+    <string name="monet_engine_custom_bgcolor_title">Hintergrundfarbe</string>
+    <string name="monet_engine_custom_bgcolor_summary">Benutzerdefinierte Farbe für Hintergrund wählen</string>
+    <string name="monet_engine_color_override_title">Benutzerdefinierte Farbe</string>
+    <string name="monet_engine_luminance_factor_title">Helligkeit</string>
+    <string name="monet_engine_luminance_factor_summary">Höhere Werte erzeugen hellere Farben</string>
+    <string name="monet_engine_chroma_factor_title">Farbintensität</string>
+    <string name="monet_engine_chroma_factor_summary">Höhere Werte erzeugen kräftigere Farben</string>
+    <string name="monet_engine_whole_palette_title">Ganze Palette</string>
+    <string name="monet_engine_whole_palette_summary">Lässt Helligkeits- und Farbintensitätsauswahl auch sekundäre Farben beeinflussen</string>
+    <string name="monet_engine_tint_background_title">Hintergrund einfärben</string>
+    <string name="monet_engine_tint_background_summary">Lässt Helligkeits- und Farbintensitätsauswahl auch Hintergrundfarben beeinflussen</string>
+    <string name="monet_engine_style_title">Themenstil</string>
+    <string name="monet_engine_style_tonal_spot">Tonal Spot (Standard)</string>
+    <string name="monet_engine_style_vibrant">Lebhaft</string>
+    <string name="monet_engine_style_expressive">Ausdrucksstark</string>
+    <string name="monet_engine_style_spritz">Spritz</string>
+    <string name="monet_engine_style_rainbow">Regenbogen</string>
+    <string name="monet_engine_style_fruit_salad">Fruchtsalat</string>
+    <string name="monet_engine_style_monochromatic">Monochrom</string>
+    <string name="monet_engine_color_source_title">Farbquelle</string>
+    <string name="monet_engine_color_source_both">Beide (Standard)</string>
+    <string name="monet_engine_color_source_home">Homescreen-Hintergrund</string>
+    <string name="monet_engine_color_source_lock">Sperrbildschirm-Hintergrund</string>
+    <string name="monet_engine_color_source_preset">Voreinstellung</string>
+    
+    <!-- Schriftstil / Icon-Pack -->
+     <string name="theme_customization_font_title">Schriftstil</string>
+     <string name="theme_customization_font_summary">Systemschriftstil festlegen</string>
+     <string name="theme_customization_icon_pack_title">Icon-Pack</string>
+     <string name="theme_customization_icon_pack_summary">Benutzerdefinierten Icon-Pack-Stil festlegen</string>
+     <string name="theme_customization_icon_shape_title">Icon-Form</string>
+     <string name="theme_customization_icon_shape_summary">System-Icon-Formstil festlegen</string>
+     <string name="theme_customization_signal_icon_title">Signal-Icon-Stil</string>
+     <string name="theme_customization_signal_icon_summary">Benutzerdefinierten Signal-Icon-Stil festlegen</string>
+     <string name="theme_customization_wifi_icon_title">WiFi-Icon-Stil</string>
+     <string name="theme_customization_wifi_icon_summary">Benutzerdefinierten WiFi-Icon-Stil festlegen</string>
+     <string name="theme_customization_navbar_title">Navigationsleisten-Stil</string>
+     <string name="theme_customization_navbar_summary">Benutzerdefinierten Navigationsleisten-Stil festlegen</string>
+     <string name="theme_customization_data_title">Daten-Icon-Stil</string>
+     <string name="theme_customization_data_summary">Benutzerdefinierten Daten-Icon-Stil festlegen</string>
+     <string name="theme_customization_lock_clock_title">Sperrbildschirm-Uhrschrift</string>
+     <string name="theme_customization_lock_clock_summary">LS-Uhrschriftstil festlegen</string>
+          
+    <!-- Sperrbildschirm-Batterieinfo -->
+     <string name="lockscreen_battery_info_title">Sperrbildschirm-Ladeinfo</string>
+     <string name="lockscreen_battery_info_summary">Maximalen Laderstrom, Spannung und Batterietemperatur beim Laden auf dem Sperrbildschirm anzeigen</string>
+    
+    <!-- Ambient-Anpassungen -->
+    <string name="ambient_text_category">Textanpassungen</string>
+    <string name="ambient_image_category">Bildanpassungen</string>
+    <string name="ambient_text_category_summary">Anpassen des Aussehens von Ambient-AOD</string>
+    <string name="ambient_text_title">Ambient-Text</string>
+    <string name="ambient_text_summary">Ambient-Text in AoD anzeigen</string>
+    <string name="ambient_text_animation_title">Ambient-Text-Animation</string>
+    <string name="ambient_text_animation_summary">Animation beim Anzeigen von AoD zeigen</string>
+    <string name="ambient_text_size_title">Ambient-Textgröße</string>
+    <string name="ambient_text_font_title">Ambient-Schriftart</string>
+    <string name="ambient_text_string_title">Ambient-Text festlegen</string>
+    <string name="ambient_text_align_title">Ambient-Textausrichtung</string>
+    <string name="ambient_text_align_start_top">Rechts oben</string>
+    <string name="ambient_text_align_start_center">Rechts mittig</string>
+    <string name="ambient_text_align_start_bottom">Rechts unten</string>
+    <string name="ambient_text_align_center">Zentriert</string>
+    <string name="ambient_text_align_end_top">Links oben</string>
+    <string name="ambient_text_align_end_center">Links mittig</string>
+    <string name="ambient_text_align_end_bottom">Links unten</string>
+    <string name="ambient_text_type_color_title">Ambient-Textfarbtyp</string>
+    <string name="ambient_text_color_title">Ambient-Textfarbe</string>
+    <string name="ambient_notification_light_color_mode_accent">System-Akzentfarbe</string>
+    <string name="ambient_notification_light_color_mode_custom">Benutzerdefinierte Farbe</string>
+    <string name="ambient_notification_light_color_mode_wall">Hintergrundfarbe</string>
+    <string name="ambient_image_title">Ambient-Bild</string>
+    <string name="file_header_select_title">Lokales Bild auswählen</string>
+    <string name="file_header_select_summary">Bild aus Speicher auswählen</string>
+    
+    <string name="ambient_display_always_on_title">Immer eingeschaltet</string>
+    <string name="ambient_display_always_on_summary">Zeit, Benachrichtigungssymbole und andere Infos anzeigen. Erhöhter Akkuverbrauch.</string>
+
+    <!-- Doze beim Laden -->
+    <string name="doze_on_charge_title">Beim Laden immer anzeigen</string>
+    <string name="doze_on_charge_summary">Anzeigen, dass Gerät geladen wird</string>
+    
+    <!-- Aufwachoptionen -->
+    <string name="wakeup_when_plugged_unplugged_title">Beim Anschließen aufwecken</string>
+    <string name="wakeup_when_plugged_unplugged_summary">Gerät aufwecken, wenn Ladegerät angeschlossen/getrennt wird.</string>
+    
+    <!-- Statusleiste - Batterie -->    
+    <string name="status_bar_battery_category_title">Batteriestil</string>
+    <string name="status_bar_battery_style_title">Batteriestil</string>
+    <string name="status_bar_battery_style_summary">Statusleisten- und QS-Batteriestile</string>
+    <string name="status_bar_battery_style_icon_portrait">Symbol hochkant</string>
+    <string name="status_bar_battery_style_icon_rlandscape">Symbol quer (Rechts)</string>
+    <string name="status_bar_battery_style_icon_landscape">Symbol quer (Links)</string>
+    <string name="status_bar_battery_style_circle">Kreis</string>
+    <string name="status_bar_battery_style_dotted_circle">Gepunkteter Kreis</string>
+    <string name="status_bar_battery_style_filled_circle">Gefüllter Kreis</string>
+    <string name="status_bar_battery_style_big_circle">Großer Kreis</string>
+    <string name="status_bar_battery_style_big_dotted_circle">Großer gepunkteter Kreis</string>
+    <string name="status_bar_battery_style_land_a">Querformat Einfach</string>
+    <string name="status_bar_battery_style_land_b">Querformat NeNine</string>
+    <string name="status_bar_battery_style_land_c">Querformat ColorOS</string>
+    <string name="status_bar_battery_style_land_d">Querformat Liebe</string>
+    <string name="status_bar_battery_style_land_e">Querformat Baseball</string>
+    <string name="status_bar_battery_style_land_f">Querformat Halb gefüllt</string>
+    <string name="status_bar_battery_style_land_g">Querformat Tadika Mesra</string>
+    <string name="status_bar_battery_style_land_h">Querformat MIUI</string>
+    <string name="status_bar_battery_style_land_i">Querformat Buddy</string>
+    <string name="status_bar_battery_style_land_j">Querformat Streifenpfad</string>
+    <string name="status_bar_battery_style_land_k">Querformat iOS Vierzehn</string>
+    <string name="status_bar_battery_style_land_l">Querformat iOS Sechzehn</string>
+    <string name="status_bar_battery_style_land_m">Querformat iOS Umriss</string>
+    <string name="status_bar_battery_style_land_n">Querformat Lineal</string>
+    <string name="status_bar_battery_style_land_o">Querformat Windows</string>
+    <string name="status_bar_battery_style_text">Text</string>
+    <string name="status_bar_battery_style_hidden">Versteckt</string>
+    <string name="status_bar_battery_percent_title">Batterieprozent</string>
+    <string name="status_bar_battery_percent_hidden">Versteckt</string>
+    <string name="status_bar_battery_percent_text_inside">Innerhalb des Symbols</string>
+    <string name="status_bar_battery_percent_text_next_right">Neben dem Symbol (rechts)</string>
+    <string name="status_bar_battery_percent_text_next_left">Neben dem Symbol (links)</string>
+    <string name="status_bar_battery_text_charging_title">Batterieprozentsatz beim Laden</string>
+    <string name="status_bar_battery_text_charging_summary">Batterieprozentsatz immer beim Laden anzeigen</string>
+
+    <!-- QS-Batterie -->
+    <string name="qs_battery_category_title">QS-Batterie-Anpassungen</string>
+    <string name="qs_use_status_bar_battery_style">Statusleisten-Stil folgen</string>
+    
+    <!-- Benutzerdefinierte Ladesymbol-Stile -->
+    <string name="color_default">Standard</string>
+    <string name="custom_battery_charging_icon_title">Ladesymbole</string>
+    <string name="custom_battery_charging_icon_summary">Ladesymbol neben Batterie anzeigen</string>
+    <string name="custom_battery_charging_icon_style_title">Ladesymbol-Stil</string>
+    <string name="custom_battery_charging_icon_wh_title">Breite &amp; Höhe skalieren</string>
+
+    <!-- Ladesymbol -->
+    <string name="custom_icon_charging_symbol_title">Ladesymbol für Batterietext</string>
+    <string name="custom_symbol_charging_default">Standard (Blitz)</string>
+    <string name="custom_symbol_charging_type1">Biohazard</string>
+    <string name="custom_symbol_charging_type2">Stern</string>
+    <string name="custom_symbol_charging_type3">Smiley</string>
+    <string name="custom_symbol_charging_type4">Recycling</string>
+    <string name="custom_symbol_charging_type5">Unendlichkeit</string>
+    <string name="custom_symbol_charging_type6">Sonnenblume</string>
+    <string name="custom_symbol_charging_type7">Träne</string>
+    <string name="custom_symbol_charging_type8">Schnee</string>
+    <string name="custom_symbol_charging_type9">Dreifache Tilde</string>
+
+    <!-- Drehen -->
+    <string name="flip_batre_image_title">Batteriebild</string>
+    <string name="flip_batre_image_summary">Batteriebild drehen</string>
+    <string name="flip_batre_title">Batterie-Layout</string>
+    <string name="flip_batre_summary">Batterie-Layout drehen</string>
+
+    <!-- Benutzerdefinierte Batteriegrafik -->
+    <string name="custom_battery_drawable_title">Verschiedenes zur Batteriegrafik</string>
+    <string name="custom_battery_scaled_perimeter_alpha_title">Skalierte Randtransparenz</string>
+    <string name="custom_battery_scaled_perimeter_alpha_summary">Skalierte Randtransparenz verwenden</string>
+    <string name="custom_battery_scaled_fill_alpha_title">Skalierte Fülltransparenz verwenden</string>
+    <string name="custom_battery_scaled_fill_alpha_summary">Skalierte Fülltransparenz</string>
+    <string name="custom_battery_color_title">Benutzerdefinierte Batteriefarbe</string>
+    <string name="custom_battery_color_summary">Auf #ff000000 setzen für Standard-Mischfarbe</string>
+    <string name="custom_battery_charging_color_title">Ladefarbe</string>
+    <string name="custom_battery_fill_color_title">Benutzerdefinierte Füllfarbe</string>
+    <string name="custom_battery_fill_grad_color_title">Füllverlaufsfarbe</string>
+    <string name="custom_battery_fill_grad_color_summary">#ff000000 zum Deaktivieren des Verlaufs</string>
+    <string name="custom_battery_powersave_color_title">Stromsparmodus-Farbe</string>
+    <string name="custom_battery_powersave_fill_color_title">Stromsparmodus-Füllfarbe</string>
+    <string name="custom_battery_rainbow_fill_title">Regenbogen-Füllfarbe</string>
+    <string name="custom_battery_rainbow_fill_summary">Nur für Stile Buddy &amp; Streifenpfad</string>
+    <string name="sthumb_new_tint_picker_summary">RGB-Farbwähler verwenden</string>
+
+    <!-- Benutzerdefiniertes Batterie-Layout -->
+    <string name="custom_battery_layout_title">Verschiedenes zum Batterie-Layout</string>
+    <string name="custom_battery_rotation_title">Batteriebild-Rotation</string>
+    <string name="custom_battery_rotation_summary">Querformat-Batterie drehen</string>
+    <string name="custom_battery_leftpct_title">Batterieprozentsatz links</string>
+    <string name="custom_battery_leftpct_summary">Batterieprozentsatz links platzieren</string>
+
+    <!-- Benutzerdefinierte Batterie-Dimensionen -->
+    <string name="custom_battery_dimension_title">Benutzerdefinierte Batterie-Dimensionen</string>
+    <string name="custom_battery_dimension_summary">Benutzerdefinierte einstellbare Dimensionswerte verwenden</string>
+    <string name="custom_battery_height">Höhe</string>
+    <string name="custom_battery_width">Breite</string>
+    <string name="custom_battery_top">Abstand oben</string>
+    <string name="custom_battery_bottom">Abstand unten</string>
+    <string name="custom_battery_left">Abstand links</string>
+    <string name="custom_battery_right">Abstand rechts</string>
+    
+    <!-- Status bar - Battery Bar -->
+    <string name="battery_bar_title">Batteriebalken</string>
+    <string name="battery_bar_summary">Batteriebalken über der Statusleiste anzeigen und anpassen</string>
+    <string name="battery_bar_color">Farbe</string>
+    <string name="battery_bar_charging_color">Ladefarbe</string>
+    <string name="battery_bar_battery_low_color">Farbe bei niedrigem Akku</string>
+    <string name="battery_bar_style_title">Ausrichtung</string>
+    <string name="battery_bar_thickness_title">Dicke</string>
+    <string name="battery_bar_animate_title">Ladeanimation</string>
+    <string name="battery_bar_style_regular">Standard</string>
+    <string name="battery_bar_style_center_mirrored">Zentriert gespiegelt</string>
+    <string name="battery_bar_style_reversed">Umgekehrt</string>
+    <string name="battery_bar_use_charging_color">Benutzerdefinierte Ladefarbe</string>
+    <string name="battery_bar_blend_color_title">Farben mischen</string>
+    <string name="battery_bar_blend_color_summary">Farben entsprechend dem Batterieprozentwert mischen</string>
+    <string name="battery_bar_blend_color_reverse_title">Farbrichtung umkehren</string>
+    <string name="battery_bar_blend_color_reverse_summary_off">Voll → leer: rot ← grün ← blau ← rot</string>
+    <string name="battery_bar_blend_color_reverse_summary_on">Voll → leer: rot → grün → blau → rot</string>
+
+    <!-- QS Footer Text -->
+    <string name="qs_footer_text_title">QS-Fußzeilentext</string>
+    <string name="qs_footer_text_summary">Text am unteren Rand des QS-Panels anzeigen</string>
+    <string name="qs_footer_text_string_title">Fußzeilentext anpassen</string>
+    <string name="qs_footer_text_string_summary">Auf leer setzen für Standard-Unendlich-Symbol</string>
+
+   <!-- QS footer data usage -->
+    <string name="qs_show_data_usage_title">Datenverbrauch anzeigen</string>
+    <string name="qs_show_data_usage_summary">Täglichen Mobilfunk-/WLAN-Datenverbrauch in QS-Fußzeile anzeigen</string>
+    
+    <!-- Status bar - Clock -->
+     <string name="status_bar_clock_title">Uhr &amp; Datum</string>
+     <string name="status_bar_clock_summary">Uhr &amp; Datum anpassen</string>
+     <string name="status_bar_clock_seconds_title">Sekunden anzeigen</string>
+     <string name="status_bar_clock_seconds_summary">Sekunden neben der Uhr in der Statusleiste anzeigen</string>
+     <string name="status_bar_clock_position_title">Uhrstil</string>
+     <string name="status_bar_clock_position_right">Rechts</string>
+     <string name="status_bar_clock_position_left">Links</string>
+     <string name="status_bar_clock_position_center">Zentriert</string>
+     <string name="status_bar_clock_position_hidden">Versteckt</string>
+     <string name="status_bar_clock_auto_hide_title">Automatisch ausblenden</string>
+     <string name="status_bar_clock_auto_hide_launcher_summary">Uhr ausblenden, wenn Launcher sichtbar ist</string>
+     <string name="status_bar_clock_auto_hide_summary">Uhr in regelmäßigen Abständen ausblenden</string>
+     <string name="status_bar_clock_auto_hide_hdur_title">Ausblenddauer</string>
+     <string name="status_bar_clock_auto_hide_hdur_summary">Anzahl der Sekunden, in denen die Uhr ausgeblendet wird</string>
+     <string name="status_bar_clock_auto_hide_sdur_title">Anzeigedauer</string>
+     <string name="status_bar_clock_auto_hide_sdur_summary">Anzahl der Sekunden, bevor die Uhr ausgeblendet wird</string>
+     <string name="status_bar_am_pm_title">AM/PM-Stil</string>
+     <string name="status_bar_am_pm_info">24-Stunden-Format ist aktiviert</string>
+     <string name="status_bar_am_pm_normal">Normal</string>
+     <string name="status_bar_am_pm_small">Klein</string>
+     <string name="status_bar_am_pm_hidden">Versteckt</string>
+     <string name="status_bar_date_title">Datum</string>
+     <string name="status_bar_date_none">Versteckt</string>
+     <string name="status_bar_date_small">Klein</string>
+     <string name="status_bar_date_normal">Normal</string>
+     <string name="status_bar_date_format_title">Datumsformat</string>
+     <string name="status_bar_date_style">Datumsstil</string>
+     <string name="status_bar_date_style_normal">Normal</string>
+     <string name="status_bar_date_style_lowercase">Kleinbuchstaben</string>
+     <string name="status_bar_date_style_uppercase">Großbuchstaben</string>
+     <string name="status_bar_date_format_custom">Benutzerdefiniertes Java-Format</string>
+     <string name="status_bar_date_string_edittext_title">Muss im DateFormat-Format sein, z.B. MM/TT/JJ</string>
+     <string name="status_bar_date_string_edittext_summary">Text eingeben</string>
+     <string name="clock_date_position">Datumsposition</string>
+     <string name="clock_date_right">Rechts der Uhr</string>
+     <string name="clock_date_left">Links der Uhr</string>
+
+    <!-- Statusbar Clock background chip -->
+    <string name="statusbar_clock_chip_title">Hintergrund-Chip</string>
+    <string name="statusbar_clock_chip_summary">Akzentuierten Chip hinter der Uhr anzeigen</string>
+    <string name="solid_accent">Akzent</string>
+    <string name="outline">Umriss</string>
+    <string name="solid_accent_gradient">Verlauf</string>
+    <string name="solid_gradient">Fester Verlauf seitlich</string>
+    <string name="solid_gradient_corner">Fester Akzentverlauf scharf</string>
+    <string name="solid_gradient_void">Verlaufsleere</string>
+    <string name="solid_gradient_neumorph">Neumorph-Verlauf</string>
+    <string name="solid_gradient_stroke">Scharfer Verlaufsstrich</string>
+    <string name="solid_accent_transperent">Akzent transparent</string>    
+    <string name="solid_gradient_light">Verlauf hell</string>
+    <string name="solid_gradient_shape">Scharfe Verlaufsecke</string>
+    <string name="solid_gradient_void_light">Verlaufsleere hell</string>
+    
+   <!-- Statusbar logo -->
+    <string name="status_bar_logo_title">Logo</string>
+    <string name="default_string">Standard</string>
+    <string name="status_bar_logo_summary">Logo in der Statusleiste anzeigen</string>
+    <string name="status_bar_logo_primary_switch_title">Logo verwenden</string>
+    <string name="status_bar_logo_position_title">Position</string>
+    <string name="status_bar_logo_position_summary">Wählen Sie die Seite, auf der das Logo angezeigt werden soll, links oder rechts</string>
+    <string name="status_bar_logo_position_right">Rechts</string>
+    <string name="status_bar_logo_position_left">Links</string>
+    <string name="status_bar_logo_color_title">Farbe</string>
+    <string name="status_bar_logo_color_default">Standard (Weiß)</string>
+    <string name="status_bar_logo_color_accent">Akzent</string>
+    <string name="status_bar_logo_color_custom">Benutzerdefiniert</string>
+    <string name="status_bar_logo_style_title">Stil</string>
+    <string name="status_bar_logo_style_infinity">Infinity X</string>
+    <string name="status_bar_logo_style_adidas">Adidas</string>
+    <string name="status_bar_logo_style_airjordan">Air Jordan</string>
+    <string name="status_bar_logo_style_alien">Alien</string>
+    <string name="status_bar_logo_style_amogus">Amogus</string>
+    <string name="status_bar_logo_style_apple">Apple</string>
+    <string name="status_bar_logo_style_avengers">Avengers</string>
+    <string name="status_bar_logo_style_batman">Batman</string>
+    <string name="status_bar_logo_style_batman_tdk">Batman The Dark Knight</string>
+    <string name="status_bar_logo_style_beats">Beats</string>
+    <string name="status_bar_logo_style_biohazard">Biohazard</string>
+    <string name="status_bar_logo_style_blackberry">BlackBerry</string>
+    <string name="status_bar_logo_style_captain_america">Captain America</string>
+    <string name="status_bar_logo_style_cannabis">Cannabis</string>
+    <string name="status_bar_logo_style_flash">Flash</string>
+    <string name="status_bar_logo_style_fire">Fire</string>
+    <string name="status_bar_logo_style_ghost">Ghost</string>
+    <string name="status_bar_logo_style_heart">Heart</string>
+    <string name="status_bar_logo_style_ironman">Iron Man</string>
+    <string name="status_bar_logo_style_mint">Linux Mint</string>
+    <string name="status_bar_logo_style_nike">Nike</string>
+    <string name="status_bar_logo_style_ninja">Ninja</string>
+    <string name="status_bar_logo_style_pac_man">Pac-Man</string>
+    <string name="status_bar_logo_style_puma">Puma</string>
+    <string name="status_bar_logo_style_robot">Robot</string>
+    <string name="status_bar_logo_style_rog">ROG</string>
+    <string name="status_bar_logo_style_spiderman">Spider-Man</string>
+    <string name="status_bar_logo_style_superman">Superman</string>
+    <string name="status_bar_logo_style_tux">Tux</string>
+    <string name="status_bar_logo_style_ubuntu">Ubuntu</string>
+    <string name="status_bar_logo_style_windows">Windows</string>
+    <string name="status_bar_logo_style_xbox">Xbox</string>
+    
+    <!-- Qs Transparency -->
+    <string name="qs_transparency_summary">Wählen Sie, wie transparent Ihr QS sein soll</string>
+    <string name="qs_transparency_title">QS-Transparenz</string>
+
+   <!-- Statusbar colored icons -->
+    <string name="statusbar_colored_icons_title">Farbige Symbole</string>
+    <string name="statusbar_colored_icons_summary">Echte App-Symbole für Benachrichtigungssymbole in der Statusleiste verwenden</string>
+
+    <!-- Notification Counters-->
+    <string name="status_bar_notif_count_title">Benachrichtigungszähler</string>
+    <string name="status_bar_notif_count_summary">Anzahl ungelesener Benachrichtigungen auf jedem App-Symbol anzeigen</string>
+    
+    <!-- Annoying Notifications -->
+    <string name="notification_sound_vib_screen_on_title">Benachrichtigungston bei eingeschaltetem Bildschirm</string>
+    <string name="notification_sound_vib_screen_on_summary">Ton und Vibration für Benachrichtigungen abspielen, wenn der Bildschirm eingeschaltet ist</string>
+
+    <!-- Screen Off animation -->
+    <string name="screen_off_animation_title">Bildschirmaus-Animation</string>
+    <string name="screen_off_animation_default">Standard</string>
+    <string name="screen_off_animation_crt">CRT</string>
+    <string name="screen_off_animation_scale">Skalieren</string>
+    
+    <!-- Quick Settings brightness slider -->
+     <string name="qs_show_brightness_slider_title">Helligkeitsregler</string>
+     <string name="qs_show_brightness_slider_never">Nie anzeigen</string>
+     <string name="qs_show_brightness_slider_expanded">Bei erweitertem QS anzeigen</string>
+     <string name="qs_show_brightness_slider_always">Immer anzeigen</string>
+     <string name="qs_show_brightness_slider_not_expanded">Bei nicht erweitertem QS anzeigen</string>
+     <string name="qs_brightness_slider_position_title">Position</string>
+     <string name="qs_brightness_slider_position_top">Oben</string>
+     <string name="qs_brightness_slider_position_bottom">Unten</string>
+    <!-- Quick Settings brightness icon -->
+     <string name="qs_show_auto_brightness_title">Auto-Helligkeitssymbol</string>
+     <string name="qs_show_auto_brightness_summary">Umschalter für adaptive Helligkeit neben dem Regler anzeigen</string>
+    
+    <!-- Pulse music visualizer -->
+    <string name="pulse_help_policy_notice_title">Über Pulse</string>
+    <string name="pulse_help_policy_notice_summary">Pulse ist ein brillanter Audio-Visualizer, wenn Musik auf dem Gerät abgespielt wird</string>
+    <string name="pulse_settings">Pulse</string>
+    <string name="pulse_settings_summary">Audio-Visualizer für Navigationsleiste, Sperrbildschirm und Ambient Display</string>
+    <string name="show_lockscreen_pulse_title">Sperrbildschirm-Pulse</string>
+    <string name="show_lockscreen_pulse_summary">Audio-Visualizer auf dem Sperrbildschirm</string>
+    <string name="show_ambient_pulse_title">Ambient-Pulse</string>
+    <string name="show_ambient_pulse_summary">Audio-Visualizer auf dem Ambient Display</string>
+    <string name="pulse_render_mode_title">Render-Modus</string>
+    <string name="pulse_render_mode_fading_bars">Verblassende Blöcke</string>
+    <string name="pulse_render_mode_solid_lines">Durchgehende Linien</string>
+    <string name="pulse_legacy_mode_advanced_category">Einstellungen für verblassende Blöcke</string>
+    <string name="pulse_custom_fudge_factor">Vernunftlevel</string>
+    <string name="pulse_lavalamp_speed_title">Lavalampe-Geschwindigkeit</string>
+    <string name="pulse_solid_units_count">Anzahl durchgehender Linien</string>
+    <string name="pulse_solid_units_opacity">Deckkraft durchgehender Linien</string>
+    <string name="pulse_solid_dimen_category">Einstellungen für durchgehende Linien</string>
+    <string name="pulse_color_mode_title">Farbe</string>
+    <string name="pulse_color_accent">Akzent</string>
+    <string name="pulse_color_custom">Benutzerdefiniert</string>
+    <string name="pulse_color_lava_lamp">Lavalampe</string>
+    <string name="pulse_color_user_title">Farbe auswählen</string>
+    <string name="pulse_color_auto">Album</string>
+    <string name="pulse_smoothing_enabled_title">Glättung aktivieren</string>
+    <string name="pulse_smoothing_enabled_summary">Jeder Balken wird sanfter animiert</string>
+    <string name="pulse_custom_dimen">Balkenbreite</string>
+    <string name="pulse_custom_div">Balkenabstand</string>
+    <string name="pulse_filled_block_size">Blockgröße</string>
+    <string name="pulse_empty_block_size">Blockabstand</string>
+    <string name="pulse_solid_units_rounded_title">Durchgehende Linien abgerundet</string>
+    <string name="pulse_solid_units_rounded_summary">Durchgehende Linien abrunden</string>
+
+    <!-- Pulse Gravity and mirror options -->
+    <string name="pulse_custom_gravity_title">Ausrichtung</string>
+    <string name="pulse_custom_gravity_bottom">Unten</string>
+    <string name="pulse_custom_gravity_top">Oben</string>
+    <string name="pulse_custom_gravity_center">Zentriert</string>
+    <string name="visualizer_center_mirrored_title">Zentriert gespiegelt</string>
+    <string name="visualizer_center_mirrored_summary">Visualizer im zentriert gespiegelten Modus anzeigen</string>
+    <string name="pulse_vertical_mirror_title">Vertikaler Spiegel</string>
+    <string name="pulse_vertical_mirror_summary">Erstellt einen weiteren Pulse und spiegelt ihn vertikal</string>
+
+    <!-- Pocket Mode -->
+    <string name="pocket_mode">Taschenmodus</string>
+    <string name="pocket_mode_summary">Blockiert Bildschirmeingaben, während das Gerät in der Tasche ist</string>
+    
+    <!-- Compact QS Media Player-->
+    <string name="qs_compact_media_player_mode_title">Kompakter QS-Mediaplayer</string>
+    <string name="qs_compact_media_player_mode_summary">Kompakten Modus für QuickSettings-Mediaplayer aktivieren</string>
+    
+    <!-- Media player settings -->
+    <string name="media_controls_always_show_time_title">Medienzeit anzeigen</string>
+    <string name="media_controls_always_show_time_summary">Immer verstrichene und Gesamtzeit im Mediaplayer anzeigen</string>
+    <string name="media_controls_squiggle_title">Gewellter Fortschritt</string>
+    <string name="media_controls_squiggle_summary">Gewellten Fortschrittsbalken im Mediaplayer anzeigen\nErfordert einen SystemUI-Neustart</string>
+    <string name="media_controls_actions_title">Benutzerdefinierte Aktionsgrenze</string>
+    <string name="media_controls_actions_summary">Maximale Anzahl von Schaltflächen, die Apps zum Player hinzufügen dürfen</string>
+    <string name="media_controls_time_as_next_title">Zeit als nächster/vorheriger</string>
+    <string name="media_controls_time_as_next_summary">Nächste/vorherige Schaltflächen ausblenden und stattdessen die immer angezeigte Zeit verwenden</string>
+    <string name="media_controls_ripple_title">Ripple-Effekte</string>
+    <string name="media_controls_ripple_summary">Ripple-Effekte bei Interaktion mit Mediensteuerung steuern</string>
+    <string name="media_controls_turbulence_title">Turbulenz-Effekt</string>
+    <string name="media_controls_turbulence_summary">Turbulenz-Effekt für eine dynamische Mediensteuerung aktivieren</string>
+    
+    <!-- Brightness slider haptic feedback -->
+    <string name="qs_brightness_slider_haptic_title">Haptisches Feedback</string>
+    <string name="qs_brightness_slider_haptic_summary">Haptisches Feedback bei Helligkeitsänderung mit dem Regler bereitstellen</string>
+    
+    <!-- Volume panel haptic -->
+    <string name="haptic_on_volume_slider_title">Haptik für Lautstärkeregler</string>
+    <string name="haptic_on_volume_slider_summary">Haptisches Feedback bei Lautstärkeänderung mit dem Regler bereitstellen</string>
+    
+    <!-- Volume panel to left -->
+    <string name="volume_panel_on_left_title">Lautstärkepanel links anzeigen</string>
+    <string name="volume_panel_on_left_summary">Lautstärkepanel auf der linken Bildschirmseite anzeigen</string>
+    
+    <!-- Volume Styles -->
+    <string name="revamped_aosp_style">Überarbeiteter AOSP-UI-Stil</string>
+    <string name="rui_style">Realme-UI-Stil</string>
+    <string name="stock_style">Stock-UI-Stil</string>
+    <string name="double_layer_style">Doppelschicht-Stil</string>
+    <string name="gradient_style">Verlaufsstil</string>
+    <string name="neumorph_style">Neumorph-Stil</string>
+    <string name="neumorph_outline_style">Neumorph-Umrissstil</string>
+    <string name="outline_style">Umrissstil</string>
+    <string name="shaded_layer_style">Schattierter Schichtstil</string>
+    <string name="volume_style_title">Lautstärkepanel-Stile</string>
+    
+    <!-- Volume TextView -->
+    <string name="volume_persen_switch_title">Lautstärke-Prozent</string>
+    <string name="volume_persen_switch_summary">Prozentangabe im Lautstärkepanel anzeigen</string>
+    <string name="volume_persen_style_title">Prozent-Position</string>
+    <string name="volume_persen_style_top">Oben</string>
+    <string name="volume_persen_style_bottom">Unten</string>
+
+    <!-- Volume button music control -->
+    <string name="volume_button_music_control_title">Wiedergabesteuerung</string>
+    <string name="volume_button_music_control_summary">Wenn der Bildschirm aus ist, überspringen langes Drücken der Lautstärketasten Musikstücke</string>
+    
+    <!-- Volume rocker wake -->
+    <string name="volume_rocker_wake_title">Lautstärketasten-Weckfunktion</string>
+    <string name="volume_rocker_wake_summary">Gerät durch Drücken der Lautstärketasten aufwecken</string>
+    
+    <!-- Volume call control -->
+    <string name="volume_answer_call_title">Anruf annehmen</string>
+    <string name="volume_answer_call_summary">Eingehende Anrufe durch Drücken der Lautstärketasten annehmen</string>
+
+    <!-- Fingerprint authentication vibration -->
+    <string name="fprint_success_vib_title">Fingerabdruck-Authentifizierungsvibration</string>
+    <string name="fprint_success_vib_summary">Bei erfolgreicher Fingerabdruck-Authentifizierung vibrieren</string>
+    <string name="fprint_error_vib_title">Fingerabdruck-Fehlervibration</string>
+    <string name="fprint_error_vib_summary">Bei fehlerhafter Fingerabdruck-Authentifizierung vibrieren</string>
+    
+    <!-- Network traffic -->
+    <string name="network_traffic_settings_title">Netzwerkverkehrsmonitor</string>
+    <string name="network_traffic_settings_summary">Aktuelle Netzwerkverkehrsstufen anzeigen und anpassen</string>
+    <string name="network_traffic_location_title">Position</string>
+    <string name="network_traffic_location_disable">Deaktiviert</string>
+    <string name="network_traffic_location_statusbar">Statusleiste</string>
+    <string name="network_traffic_location_quick_statusbar">Schnellstatusleiste</string>
+    <string name="network_traffic_mode_title">Anzeigemodus</string>
+    <string name="network_traffic_mode_up">Nur Upload</string>
+    <string name="network_traffic_mode_down">Nur Download</string>
+    <string name="network_traffic_mode_all">Upload und Download</string>
+    <string name="network_traffic_autohide">Automatisch ausblenden</string>
+    <string name="network_traffic_autohide_summary">Verkehrsmonitor bei Inaktivität ausblenden</string>
+    <string name="network_traffic_autohide_kilobits" translatable="false">Kb/s</string>
+    <string name="network_traffic_autohide_kilobytes" translatable="false">KB/s</string>
+    <string name="network_traffic_autohide_threshold">Inaktivitätsschwelle</string>
+    <string name="network_traffic_refresh_interval_title">Aktualisierungsintervall</string>
+    <string name="network_traffic_refresh_interval_summary">Dauer, nach der die Geschwindigkeit neu gemessen wird</string>
+    <string name="network_traffic_units_title">Verkehrsmessungseinheiten</string>
+    <string name="network_traffic_units_bits">Bits pro Sekunde (b/s)</string>
+    <string name="network_traffic_units_kilobits">Kilobits pro Sekunde (kb/s)</string>
+    <string name="network_traffic_units_megabits">Megabits pro Sekunde (Mb/s)</string>
+    <string name="network_traffic_units_bytes">Bytes pro Sekunde (B/s)</string>
+    <string name="network_traffic_units_kilobytes">Kilobytes pro Sekunde (kB/s)</string>
+    <string name="network_traffic_units_megabytes">Megabytes pro Sekunde (MB/s)</string>
+    <string name="network_traffic_hidearrow">Pfeile ausblenden</string>
+    <string name="network_traffic_hidearrow_summary">Indikatorpfeile für Netzwerkverkehr ausblenden</string>
+
+    <!-- Less boring heads up -->
+    <string name="heads_up_notifications">Pop-up-Benachrichtigungen</string>
+    <string name="summary_heads_up_enabled">Pop-up-Benachrichtigungen sind aktiviert</string>
+    <string name="summary_heads_up_disabled">Pop-up-Benachrichtigungen sind deaktiviert</string>
+    <string name="less_boring_heads_up_title">Priorisierte Pop-ups</string>
+    <string name="less_boring_heads_up_summary">Pop-ups nur für Anrufe, Nachrichten, Alarme, Erinnerungen und priorisierte Unterhaltungen anzeigen</string>
+    
+    <!-- Compact HUN -->
+    <string name="compact_heads_up_notifications_enabled_title">Kompakte Pop-ups</string>
+    <string name="compact_heads_up_notifications_enabled_summary">Benachrichtigungen in kompakter Größe anzeigen</string>
+
+    <!-- Depth Wallpaper -->
+    <string name="depth_wallpaper_category">Tiefen-Hintergrundbild</string>
+    <string name="dw_file_header_select_title">Tiefen-Hintergrundbild-Motiv auswählen</string>
+    <string name="dw_file_header_select_summary">Tiefen-Hintergrundbild-Motiv aus dem Speicher auswählen.</string>
+    <string name="quick_settings_header_needs_gallery">Sie müssen eine Galerie-App installieren!</string>
+    <string name="dw_wallpaper_enabled_title">Tiefen-Hintergrundbild</string>
+    <string name="dw_wallpaper_enabled_summary_tile">Tiefeneffekt\nauf Hintergrundbild anwenden</string>
+    <string name="dw_wallpaper_enabled_summary">iOS-inspiriertes Tiefen-Hintergrundbild aktivieren. Erfordert ein Motivbild.</string>
+    <string name="dw_wallpaper_opacity_title">Tiefen-Hintergrundbild-Deckkraft</string>
+    <string name="depth_wallpaper_offset_x_title">Tiefen-Hintergrundbild horizontaler Versatz</string>
+    <string name="depth_wallpaper_offset_y_title">Tiefen-Hintergrundbild vertikaler Versatz</string>
+    <string name="dw_footer_text">
+        Die Tiefen-Hintergrundbild-Funktion, inspiriert von iOS\' Wallpaper Subject Segmentation, ermöglicht das Überlagern eines Motivs über der Sperrbildschirmuhr, um einen Hintergrundbild-Tiefeneffekt zu zeigen.\n\nSo richten Sie die Tiefen-Hintergrundbild-Funktion ein:\n1. Stellen Sie ein Hintergrundbild mit dem Motiv oder einem Hintergrund ein, über dem das Motiv erscheinen soll.\n2. Wählen Sie ein Motivbild zur Verfolgung aus, dieses Bild wird über der Sperrbildschirmuhr überlagert.\n3. Passen Sie die Versätze und Deckkraft nach Bedarf an.
+    </string>
+    
+    <!-- Privacy Indicator -->
+    <string name="mic_camera_privacy_indicator_title">Mikrofon- und Kamera-Privatsphäre-Indikator</string>
+    <string name="mic_camera_privacy_indicator_summary">Indikator anzeigen, wenn eine App Mikrofon oder Kamera verwendet</string>
+    <string name="location_privacy_indicator_title">Standort-Privatsphäre-Indikator</string>
+    <string name="location_privacy_indicator_summary">Indikator anzeigen, wenn eine App den Standort verwendet</string>
+    <string name="projection_privacy_indicator_title">Medienprojektions-Privatsphäre-Indikator</string>
+    <string name="projection_privacy_indicator_summary">Indikator anzeigen, wenn der Gerätebildschirm projiziert wird</string>
+    
+    <!-- Ignore window secure -->
+    <string name="laboratory_ignore_window_secure_title">Window-Secure-Flags ignorieren</string>
+    <string name="laboratory_ignore_window_secure_summary">Dies entfernt die Screenshot- und Bildschirmaufnahme-Einschränkungen für alle Anwendungen. Normalerweise werden spezielle Anwendungen in Aufnahmen durch schwarze Bereiche ersetzt. Dies kann in einigen Fällen praktisch sein, kann aber zu Datenschutzlecks führen. Nach dem Ändern dieser Option müssen Sie Anwendungen möglicherweise neu starten, damit die Änderung wirksam wird.</string>
+    
+    <!-- Application downgrade -->
+    <string name="app_downgrade_title">Anwendungs-Downgrade erlauben</string>
+    <string name="app_downgrade_summary">Ermöglicht das Downgraden von Anwendungen. Beachten Sie, dass dies zu Abstürzen und Datenbeschädigungen führen kann.</string>
+    
+    <!-- Hide screen capture status -->
+    <string name="hide_screen_capture_status_title">Bildschirmaufnahme-Status ausblenden</string>
+    <string name="hide_screen_capture_status_summary">Bildschirmaufnahme- und Bildschirmaufzeichnungs-Status für alle Anwendungen ausblenden. Kann in einigen Fällen praktisch sein, kann aber zu Datenschutzlecks führen. Anwendungen müssen neu gestartet werden, damit die Änderung wirksam wird.</string>
+
+    <!-- No storage restrict -->
+    <string name="no_storage_restrict_title">Keine Speichereinschränkung</string>
+    <string name="no_storage_restrict_summary">Entfernt die Einschränkung bei der Ordnerauswahl über das Storage Access Framework. Kann in einigen Fällen praktisch sein, kann aber zu Datenschutzlecks führen.</string>
+    
+    <!-- Hide developer status -->
+    <string name="hide_developer_status_title">Entwicklerstatus ausblenden</string>
+    <string name="hide_developer_status_summary">Verhindert, dass Apps den ADB- und Entwicklermodus-Status überprüfen</string>
+    <string name="search">Suche</string>
+
+    <!-- Spoof storage encryption status -->
+    <string name="spoof_storage_encryption_status_title">Speicherverschlüsselungs-Spoofing verwenden</string>
+    <string name="spoof_storage_encryption_status_summary">Speicherverschlüsselungsstatus als verschlüsselt vortäuschen</string>
+    
+    <!-- Incall vibrate options -->
+    <string name="incall_vibration_category">Anruf-Vibrationsoptionen</string>
+    <string name="incall_vibrate_connect_title">Bei Verbindung vibrieren</string>
+    <string name="incall_vibrate_call_wait_title">Bei Anrufwartung vibrieren</string>
+    <string name="incall_vibrate_disconnect_title">Bei Trennung vibrieren</string>
+    
+    <!-- Incall options -->
+    <string name="incall_category">Anrufoptionen</string>
+    <string name="flashlight_on_call_title">Blitzlicht bei eingehendem Anruf blinken</string>
+    <string name="flashlight_on_call_disabled">Deaktiviert</string>
+    <string name="flashlight_on_call_ringer">Beim Klingeln</string>
+    <string name="flashlight_on_call_no_ringer">Bei lautlosem Klingelton</string>
+    <string name="flashlight_on_call_silent">Bei kompletter Stille (kein Klingelton oder Vibrator)</string>
+    <string name="flashlight_on_call_always">Immer</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Nicht stören ignorieren</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Ob bei Nicht stören-Modus geblinkt werden soll</string>
+    <string name="flashlight_on_call_rate_title">Rate</string>
+    <string name="flashlight_on_call_rate_summary">Blinkrate des Blitzlichts bei Anruf</string>
+    
+    <!-- Carrier name on lockscreen -->
+    <string name="lockscreen_show_carrier_title">Netzbetreibername</string>
+    <string name="lockscreen_show_carrier_summary">Netzbetreibername in der Statusleiste anzeigen</string>
+
+    <!-- Wallpaper Styles -->
+    <string name="wallpaper_settings_title">Hintergrundbild-Stile</string>
+    <string name="wallpaper_settings_summary">Hintergrundbild-Stile und -Einstellungen konfigurieren</string>
+    <string name="wallpaper_blur_title">Hintergrundbild-Unschärfe</string>
+    <string name="wallpaper_blur_summary">Unschärfeeffekt für Hintergrundbild aktivieren oder deaktivieren</string>
+    <string name="wallpaper_blur_filter">Hintergrundbild-Unschärfe-Stil</string>
+    <string name="wallpaper_dim_title">Hintergrundbild-Abdunkelung</string>
+    <string name="wallpaper_dim_level_title">Hintergrundbild-Abdunkelungsstufe</string>
+    <string name="wallpaper_dim_level_summary">Abdunkelungsstufe für Hintergrundbild konfigurieren</string>
+    <string name="glass_blur">Glas-Unschärfe</string>
+    <string name="frosted_blur">Mattierte Unschärfe</string>
+    <string name="wallpaper_styles_footer">
+        Damit Hintergrundbild-Stile effektiv funktionieren, müssen Benutzer die Hintergrundbilder für Sperrbildschirm und Startbildschirm zu unterschiedlichen Zeiten einstellen.\nDasselbe Hintergrundbild kann verwendet werden, sollte aber nicht gleichzeitig auf Sperrbildschirm und Startbildschirm angewendet werden.\nDies ist optional, wenn die BEIDE-OPTION für Hintergrundbild-Unschärfe- und Abdunkelungsstile verwendet wird.
+    </string>
+
+    <!-- Status bar padding -->
+    <string name="statusbar_padding">Statusleisten-Abstand</string>
+    <string name="statusbar_top_padding">Abstand oben</string>
+    <string name="statusbar_left_padding">Abstand links</string>
+    <string name="statusbar_right_padding">Abstand rechts</string>
+    
+    <!-- Disable QS -->
+    <string name="disable_qs_title">QS bei gesichertem Sperrbildschirm ausblenden</string>
+    <string name="disable_qs_summary">Blendet QS aus, wenn das Gerät gesperrt ist. Deaktiviert nicht den Benachrichtigungsbereich</string>
+    
+    <!-- QSTile requires unlocking before being accessible -->
+    <string name="qstile_requires_unlocking_title">Geschützte QS-Kacheln</string>
+    <string name="qstile_requires_unlocking_summary">Entsperren erforderlich, um sensible QS-Kacheln zu verwenden</string>
+    
+    <!-- QS Tiles haptic -->
+    <string name="qs_tiles_haptic_feedback_title">QS-Kacheln Haptik</string>  
+    <string name="qs_tiles_haptic_feedback_summary">Vibration beim Berühren von QS-Kacheln</string>
+
+    <!-- QS tiles layout  -->
+    <string name="qs_layout_category_title">Kacheln-Layout</string>
+    <string name="qs_tile_label_hide_title">Beschriftung ausblenden</string>
+    <string name="qs_tile_label_size_title">Beschriftungstextgröße</string>
+    <string name="qs_tile_label_hide_summary">Nur Symbol in Kachel anzeigen</string>
+    <string name="qs_tile_layout_title">Vertikales Layout</string>
+    <string name="qs_tile_layout_summary">Beschriftung unter dem Symbol statt neben dem Symbol anzeigen</string>
+    <string name="qs_layout_columns_rows_title">Spalten &amp; Zeilen</string>
+    <string name="qs_layout_columns_rows_summary">QS-Spalten und -Zeilen anpassen</string>
+    <string name="qs_layout_columns_rows_footer_text">QS-Zeilen sollten gleich oder größer als QQS-Zeilen sein. Verwenden Sie eine höhere Anzahl von Spalten für Kreis-/Quadrat-Kachelstil (A11).</string>
+    <string name="qs_columns_portrait_title">Spalten (Hochformat)</string>
+    <string name="qs_columns_landscape_title">Spalten (Querformat)</string>
+    <string name="qs_rows_portrait_title">Zeilen (Hochformat)</string>
+    <string name="qs_rows_landscape_title">Zeilen (Querformat)</string>
+    <string name="qqs_rows_portrait_title">Schnelle QS-Zeilen (Hochformat)</string>
+    <string name="qqs_rows_landscape_title">Schnelle QS-Zeilen (Querformat)</string>
+
+     <!-- Weather -->
+     <string name="weather_category_title">Wetter</string>
+     <string name="weather_settings_title">Wettereinstellungen</string>
+     <string name="weather_settings_summary">Symbolpaket und Wetterdienst einrichten</string>
+     <string name="lockscreen_weather_title">Wetterbedingung</string>
+     <string name="lockscreen_weather_summary">Aktuelle Wetterbedingung und Temperatur anzeigen</string>
+     <string name="lockscreen_weather_enabled_info">Erfordert aktivierten Wetterdienst</string>
+     <string name="lockscreen_weather_location_title">Aktueller Standort</string>
+     <string name="lockscreen_weather_location_summary">Aktuellen Wetterstandort anzeigen</string>
+     <string name="lockscreen_weather_text_title">Aktuelle Bedingung</string>
+     <string name="lockscreen_weather_text_summary">Aktuelle Wetterbedingungszusammenfassung anzeigen</string>
+     <string name="lockscreen_weather_wind_info_title">Windinfo</string>
+     <string name="lockscreen_weather_wind_info_summary">Aktuelle Windgeschwindigkeit und -richtung anzeigen</string>
+     <string name="lockscreen_weather_humidity_info_title">Luftfeuchtigkeitsinfo</string>
+     <string name="lockscreen_weather_humidity_info_summary">Aktuelle Luftfeuchtigkeit in Prozent anzeigen</string>
+    
+    <!-- Island Notification -->
+    <string name="island_notification_title">Insel-Benachrichtigung</string>
+    <string name="island_notification_summary">Heads-up-Benachrichtigung im Dynamic-Island-Stil anzeigen\nWARNUNG! Das Deaktivieren dieser Option unterbricht Heads-up-Benachrichtigungen im Querformat</string>
+    <string name="island_notification_now_playing_title">Insel Now Playing</string>
+    <string name="island_notification_now_playing_summary">Aktuell abgespielten Song als Dynamic-Island-Benachrichtigung anzeigen</string>
+    <string name="island_notification_footer_text">
+        Die Insel-Benachrichtigungsfunktion, inspiriert von iOS\' Dynamic Island, verwandelt Android\'s Heads-up-Benachrichtigungen in eine schnell zugängliche und kompakte Benachrichtigungsfunktion.\n\nInsel-Schnellzugriffssteuerungen umfassen folgende Funktionen:\n1. Insel-Benachrichtigung antippen, um Anrufe schnell zu beantworten.\n2. Insel-Benachrichtigung lange drücken, um Anrufe abzulehnen.\n3. Insel-Benachrichtigung lange drücken, um die Benachrichtigungsvorschau zu erweitern.
+    </string>
+     
+    <!-- Media art -->
+     <string name="media_art_title">Medien-Cover</string>
+     <string name="media_art_summary">Medien-Cover anzeigen, wenn verfügbar</string>
+     <string name="ls_media_art_fade_level_title">Medien-Cover-Ausblendstufe</string>
+     <string name="ls_media_art_fade_level_summary">Ausblendstufe für Medien-Cover festlegen</string>
+ 
+     <!-- Lockscreen album art filter -->
+     <string name="lockscreen_albumart_filter_title">Medien-Cover-Filter</string>
+     <string name="lockscreen_albumart_filter_none">Keiner</string>
+     <string name="lockscreen_albumart_filter_grayscale">Graustufen</string>
+     <string name="lockscreen_albumart_filter_tint">Akzent-getönt</string>
+     <string name="lockscreen_albumart_filter_blur">Unschärfe</string>
+     <string name="lockscreen_albumart_filter_grayblur">Graustufen und unscharf</string>
+ 
+     <!-- Notifications/Edge light -->
+     <string name="notifications_edge_light_always_trigger_on_pulse_title">Immer bei Pulse auslösen</string>
+     <string name="notifications_edge_light_always_trigger_on_pulse_summary">Ob Randbeleuchtung immer bei Ambient Display angezeigt werden soll und nicht nur für Benachrichtigungen</string>
+     <string name="notifications_edge_light_repeat_animation_title">Animation wiederholen</string>
+     <string name="notifications_edge_light_repeat_animation_summary_on">Bis zum Timeout wiederholen</string>
+     <string name="notifications_edge_light_repeat_animation_summary_off">Nur einmal anzeigen</string>
+     <string name="notifications_edge_light_color_mode_title">Randbeleuchtungs-Farbmodus</string>
+     <string name="accent_color">Akzentfarbe (Standard)</string>
+     <string name="notification_color">Benachrichtigungsfarbe</string>
+     <string name="wallpaper_color">Hintergrundfarbe</string>
+     <string name="custom_color">Benutzerdefinierte Farbe</string>
+     <string name="notifications_edge_light_title">Randbeleuchtung</string>
+     <string name="notifications_edge_light_summary">Seitenränder des Bildschirms bei Benachrichtigungspulse aufleuchten lassen</string>
+     <string name="notifications_edge_light_enable_ttile">Aktivieren</string>
+
+    <!-- Quick settings styles -->
+    <string name="qs_styles_title">QS-Thema</string>
+    <string name="qs_outline">Umriss</string>
+    <string name="qs_two_tone">Zweifarbiger Akzent</string>
+    <string name="qs_color_pop">Farbpop</string>
+    <string name="qs_shaded">Schattiert</string>
+    <string name="qs_cyberpunk">Cyberpunk</string>
+    <string name="qs_neumorph">Neumorph</string>
+    <string name="qs_reflected">Reflektiert</string>
+    <string name="qs_surround">Umgeben</string>
+    <string name="qs_thin">Dünnlinie</string>
+
+    <!-- Brightness slider styles -->
+    <string name="brightness_slider_style_title">Helligkeitsregler-Stil</string>
+    <string name="brightness_slider_style_default">Standard</string>
+    <string name="brightness_slider_style_filled">Gefüllt</string>
+    <string name="brightness_slider_style_thin">Dünn</string>
+    <string name="brightness_slider_style_cyberpunk">Blockiger Griff</string>
+    <string name="brightness_slider_style_gradiant">Doppelschicht</string>
+    <string name="brightness_slider_style_neumorph">Neumorph</string>
+    <string name="brightness_slider_style_outline">Umriss</string>
+    <string name="brightness_slider_style_shaded">Schattiert</string>
+    <string name="brightness_slider_style_thinoutline">Inline</string>
+    <string name="brightness_slider_style_translucent">Transparent</string>
+    <string name="brightness_slider_style_leafyoutline">Blattumriss</string>
+    <string name="brightness_slider_style_minimalthumb">Minimaler Griff</string>
+    <string name="brightness_slider_style_oldschoolthumb">Old-School-Griff</string>
+    <string name="brightness_slider_style_roundedclip">Abgerundeter Clip</string>
+    <string name="brightness_slider_style_thumbslider">Griff-Schieber</string>
+    <string name="brightness_slider_style_line">Dünner Umriss</string>
+    <string name="brightness_slider_style_lighty">Lighty</string>
+
+    <!-- Quick Settings header category -->
+    <string name="header_category">Kopfzeile</string>
+
+    <!-- QS Headers -->
+    <string name="status_bar_custom_header_title">Aktivieren</string>
+    <string name="daylight_header_pack_title">Kopfzeilenbild-Sammlung</string>
+    <string name="status_bar_custom_header_shadow_title">Kopfzeilenbild-Schatten</string>
+    <string name="status_bar_custom_header_shadow_summary">Für bessere Sichtbarkeit auf hellen Bildern</string>
+    <string name="unit_percent">\u0025</string>
+    <string name="static_header_provider" translatable="false">statisch</string>
+    <string name="daylight_header_provider" translatable="false">tageslicht</string>
+    <string name="static_header_provider_title">Statisches Bild</string>
+    <string name="daylight_header_provider_title">Bildersammlung</string>
+    <string name="custom_header_provider_title">Kopfzeilenanbieter</string>
+    <string name="custom_header_browse_title">Installierte Kopfzeilen durchsuchen</string>
+    <string name="custom_header_browse_summary">Klicken Sie auf ein beliebiges Bild für den statischen Modus</string>
+    <string name="custom_header_browse_summary_new">Alle verfügbaren Kopfzeilen-Sammlungen durchsuchen</string>
+    <string name="custom_header_pick_title">Kopfzeilenbild auswählen</string>
+    <string name="custom_header_pick_summary">Bild für den statischen Modus auswählen</string>
+    <string name="style_enabled_summary">Benutzerdefiniertes Kopfzeilenbild ist EIN</string>
+    <string name="style_disabled_summary">Benutzerdefiniertes Kopfzeilenbild ist AUS</string>
+    <string name="header_provider_disabled">Deaktiviert</string>
+    <string name="custom_header_title">Benutzerdefiniertes Kopfzeilenbild</string>
+    <string name="custom_header_summary">QS-Hintergrundkopfzeilenbild auswählen</string>
+    <string name="qs_header_select_title">Bild/GIF auswählen</string>
+    <string name="qs_header_select_summary">Benutzerdefiniertes Bild oder animiertes Bild auswählen</string>
+    <string name="file_header_provider_title">Benutzerdefiniertes Bild</string>
+    <string name="file_header_provider" translatable="false">datei</string>
+    
+    <!-- QS Header offset -->
+    <string name="status_bar_custom_header_offset_title">Kopfzeilenbild-Versatz</string>
+    <string name="status_bar_custom_header_offset_summary">Größe des Bildkopfzeile anpassen</string>
+    
+    <!-- Lockscreen Clock Highlight Guide -->
+    <string name="ls_clock_face_highlight_text">Nach links oder rechts wischen, um Uhrstile zu sehen</string>
+ 
+    <!-- Lockscreen Clock Revamp --> 
+    <string name="ls_clock_custom_font_not_supported">Ausgewählte Uhr unterstützt keine benutzerdefinierten Schriftarten</string>
+    
+    <!-- Custom Clock Style -->
+    <string name="lockscreen_clock_category_title">Uhr</string>
+    <string name="lockscreen_clock_category_summary">Sperrbildschirm-Uhrstile konfigurieren</string>
+    <string name="custom_clock_style">Benutzerdefinierter Uhrstil</string>
+    
+    <!-- Lockscreen widgets  -->
+    <string name="lockscreen_widgets_title">Widgets</string>
+    <string name="lockscreen_widgets_enabled_title">Sperrbildschirm-Widgets aktivieren</string>
+    <string name="lockscreen_widgets_enabled_summary">Widgets zum Sperrbildschirm hinzufügen</string>
+    <string name="lockscreen_display_widgets_title">Geräteinfo-Widget</string>
+    <string name="lockscreen_display_widgets_summary">Geräteinfo-Widget auf dem Sperrbildschirm anzeigen</string>
+    <string name="large_widgets_category_title">Große Widgets</string>
+    <string name="main_custom_widgets1">Großes Widget 1</string>
+    <string name="main_custom_widgets2">Großes Widget 2</string>
+    <string name="mini_widgets_category_title">Mini-Widgets</string>
+    <string name="custom_widgets1">Mini-Widget 1</string>
+    <string name="custom_widgets2">Mini-Widget 2</string>
+    <string name="custom_widgets3">Mini-Widget 3</string>
+    <string name="custom_widgets4">Mini-Widget 4</string>
+    <string name="camera">Kamera</string>
+    <string name="clock_timer">Uhr/Timer</string>
+    <string name="calculator">Rechner</string>
+    <string name="gallery">Galerie</string>
+    <string name="media">Media Player</string>
+    <string name="torch">Taschenlampe</string>
+    <string name="controls_media_button_play">Abspielen</string>
+    <string name="weather">Wetter</string>
+    <string name="wifi">WLAN</string>
+    <string name="data">Daten</string>
+    <string name="ringer">Klingelton</string>
+    <string name="bt">Bluetooth</string>
+    <string name="hotspot">Hotspot</string>
+    <string name="wallet">Wallet</string>
+    <string name="qr_scanner">QR-Code-Scanner</string>
+ 
+    <!-- Lockscreen Widgets Styles -->
+    <string name="lockscreen_widgets_style_title">Sperrbildschirm-Widget-Stil</string>
+    <string name="select_widget">Widget auswählen</string>
+    <string name="lockscreen_widgets_style1">Material Abgerundet</string>
+    <string name="lockscreen_widgets_style2">Material Quadratisch</string>
+    <string name="lockscreen_widgets_style3">Transparent (Quadratisch)</string>
+    <string name="lockscreen_widgets_style4">Transparent (Abgerundet)</string>
+    <string name="lockscreen_widgets_transparency_title">Transparenz für transparente Widgets</string>
+    <string name="lockscreen_widgets_transparency_summary">Deckkraftstufe für transparente Widgets konfigurieren</string>
+
+    <!-- UDFPS settings -->
+    <string name="udfps_category">UDFPS</string>
+    <string name="udfps_settings_title">UDFPS-Anpassung</string>
+    <string name="udfps_settings_summary">Unter-Display-Fingerabdruckscanner anpassen</string>
+
+    <!-- Screen off UDFPS -->
+    <string name="screen_off_udfps_title">UDFPS bei ausgeschaltetem Bildschirm</string>
+    <string name="screen_off_udfps_summary">UDFPS aktiv halten, wenn der Bildschirm ausgeschaltet ist</string>
+
+    <!-- UDFPS Icon Picker -->
+    <string name="udfps_icon_picker_title">UDFPS-Icon-Auswahl</string>
+    <string name="udfps_icon_picker_summary">Wählen Sie Ihr bevorzugtes Fingerabdruck-Icon</string>
+
+    <!-- UDFPS Animations -->
+    <string name="udfps_recog_animation_effect_title">Benutzerdefinierte UDFPS-Animation</string>
+    <string name="udfps_recog_animation_effect_summary">Animationseffekt auswählen</string>
+    
+    <!-- Ongoing action chip -->
+    <string name="ongoing_action_chip_title">Laufende Aktion-Chip</string>
+    <string name="ongoing_action_chip_summary">Fortschrittsanzeige in der Statusleiste für laufende Aktionen wie Downloads anzeigen</string>
+    
+    <!-- QS Header Clock Styles -->
+    <string name="qs_header_clock_style_title">QS-Kopfzeilen-Uhrstil</string>
+    <string name="qs_header_style1">Chip</string>
+    <string name="qs_header_style2">Oxygen</string>
+    <string name="qs_header_style3">Analog</string>
+    <string name="qs_header_style4">Einfach</string>
+
+    <!-- A11 QS -->
+    <string name="quick_settings_tile_ui_style_title">QS-Kachel-UI</string>
+    <string name="quick_settings_tile_ui_style_a11_circle">Runde Kacheln</string>
+    <string name="quick_settings_tile_ui_style_a11_square">Quadratische Kacheln</string>
+    <string name="quick_settings_tile_ui_style_a11_mix">Runde &amp; quadratische Kacheln</string>
+
+    <!-- QS Tiles animation  -->
+    <string name="qs_tile_anim_title">Kachel-Animationstil</string>
+    <string name="qs_tile_anim_summary">Wählen Sie den Animationstil für QS-Kacheln</string>
+    <string name="qs_tile_animation_title">Kachelanimation</string>
+    <string name="qs_tile_animation_style_title">Animationstil</string>
+    <string name="qs_tile_animation_duration_title">Animationsdauer</string>
+    <string name="qs_tile_animation_interpolator_title">Animationsinterpolator</string>
+    <string name="qs_tile_animation_style_off">Keine Animation</string>
+    <string name="qs_tile_animation_style_rotate">Drehen</string>
+    <string name="qs_tile_animation_style_flipx">Flip X</string>
+    <string name="qs_tile_animation_style_flipy">Flip Y</string>
+    <string name="qs_tile_animation_interpolator_linearInterpolator">Linear</string>
+    <string name="qs_tile_animation_interpolator_accelerateInterpolator">Beschleunigen</string>
+    <string name="qs_tile_animation_interpolator_decelerateInterpolator">Verlangsamen</string>
+    <string name="qs_tile_animation_interpolator_accelerateDecelerateInterpolator">Beschleunigen verlangsamen</string>
+    <string name="qs_tile_animation_interpolator_bounceInterpolator">Hüpfen</string>
+    <string name="qs_tile_animation_interpolator_overshootInterpolator">Überschwingen</string>
+    <string name="qs_tile_animation_interpolator_anticipateInterpolator">Vorwegnehmen</string>
+    <string name="qs_tile_animation_interpolator_anticipateOvershootInterpolator">Vorwegnehmen überschwingen</string>
+
+    <!-- QS Data Usage -->
+    <string name="qs_data_usage_panel_title">Datenverbrauch-Panel</string>
+    <string name="qs_data_usage_panel_summary">Dialog mit Datenverbrauchsdetails auf erweitertem QS-Panel anzeigen</string>
+    
+    <!-- Themes/Boot animation preview -->
+    <string name="themes_boot_animation_title">Boot-Animation</string>
+    <string name="themes_boot_animation_summary">Boot-Animation-Stil festlegen</string>
+    <string name="boot_animation_preview_desc">Vorschau der ausgewählten Boot-Animation</string>
+    <string name="boot_animation_preview_summary">Zeigt eine Vorschau der aktuell ausgewählten Boot-Animation</string>
+    <string name="boot_animation_preview_title">Boot-Animation-Vorschau</string>
+    <string name="boot_animation_applied">Boot-Animation angewendet</string>
+
+    <!-- Sidebar -->
+    <string name="sidebar_title">Seitenleiste</string>
+    <string name="sidebar_summary">Apps schnell in einem schwebenden Fenster öffnen</string>
+
+    <!-- Freeform launch mode -->
+    <string name="freeform_launch_mode_title">Freeform-Startmodus</string>
+    <string name="freeform_launch_mode_1">Native AOSP</string>
+    <string name="freeform_launch_mode_2">LMOFreeForm</string>
+
+    <!-- Miscellaneous/Hide applist -->
+    <string name="hide_applist_title">App-Liste ausblenden</string>
+    <string name="hide_applist_summary">Verhindert, dass Apps ausgewählte Apps aus der App-Liste überprüfen</string>
+    <string name="menu_show_overlay">Overlay anzeigen</string>
+    <string name="menu_hide_overlay">Overlay ausblenden</string>
+    
+    <!-- QS Page Transitions -->
+    <string name="qs_transitions_title">QS-Seitenübergänge</string>
+    <string name="qs_transitions_default">Standard</string>
+    <string name="qs_transitions_cube_in">Cube ein</string>
+    <string name="qs_transitions_cube_out">Cube aus</string>
+    <string name="qs_transitions_accordion">Akkordeon</string>
+    <string name="qs_transitions_background_to_foreground">Hintergrund zu Vordergrund</string>
+    <string name="qs_transitions_depth_page">Tiefen-Seite</string>
+    <string name="qs_transitions_fade">Ausblenden</string>
+    <string name="qs_transitions_foreground_to_background">Vordergrund zu Hintergrund</string>
+    <string name="qs_transitions_rotate_down">Nach unten drehen</string>
+    <string name="qs_transitions_rotate_up">Nach oben drehen</string>
+    <string name="qs_transitions_stack">Stapeln</string>
+    <string name="qs_transitions_tablet">Tablet</string>
+    <string name="qs_transitions_zoom_in">Heranzoomen</string>
+    <string name="qs_transitions_zoom_out">Herauszoomen</string>
+    <string name="qs_transitions_zoom_out_slide">Herauszoomen gleiten</string>
+
+    <!-- Transparent notif style -->
+    <string name="transparent_notif_style">Transparenter Benachrichtigungsstil</string>
+    <string name="transparent_notif_style_summary">Reduzieren Sie die QS-Transparenz, damit diese Einstellung wirksam wird</string>
+
+    <!-- Settings UI -->
+    <string name="settings_icon_title">Einstellungen-Stil</string>
+    <string name="settings_icon_summary">Einstellungen-UI-Stil anpassen</string>
+    <string name="icons_style_category">Symbolstil</string>
+    <string name="icon_style_title">Einstellungssymbol-Stil</string>
+    <string name="icon_style_summary">Symbol- und Hintergrundstil auswählen</string>
+    <string name="icon_corner_style_title">Einstellungssymbol-Eckenstil</string>
+    <string name="icon_corner_style_summary">Eckenradius-Stil auswählen</string>
+    <string name="icon_random_colors_title">Zufällige Farben für Einstellungssymbole</string>
+    <string name="icon_random_colors_summary">Zufällige Farben für jedes Einstellungssymbol verwenden</string>
+    <string name="show_contextual_messages_title">Zufällige kontextbezogene Nachrichten anzeigen</string>
+    <string name="show_contextual_messages_summary">Zeigt zufällige zeitbasierte Begrüßungen an, die Ihren Tag lebendig machen</string>
+    <string name="show_settings_header_title">Animierte Einstellungs-Kopfzeile anzeigen</string>
+    <string name="show_settings_header_summary">Hintergrundbildbasierte Kopfzeile unter der Suchleiste anzeigen</string>
+    <string name="settings_style_footer_text">
+        Es gibt noch einige Anpassungen, die Sie an Ihrem Einstellungen-Stil vornehmen können, zusätzlich zu diesen. Ein Neustart der Einstellungen-App kann nach den vorgenommenen Anpassungen erforderlich sein.\n\nDer Einstellungen-UI-Stil umfasst folgende Anpassungen:\n1. Langes Drücken auf die Startseiten-Kopfzeile mit Hintergrundbild wird das Bildhintergrund unscharf/scharf machen.\n2. Der Text in der Startseiten-Kopfzeile ist standardmäßig Ihr Gerätename, Sie können ihn ändern oder sogar einen Leerraum in Über Telefon &gt; Gerätename einfügen.\n3. Durch Klicken auf das Avatar-Bild neben der Suchleiste können Sie Ihren Namen anpassen, der in zufälligen kontextbezogenen Begrüßungsnachrichten angezeigt wird, sowie das Avatar-Symbol. Die Google Fotos-App muss installiert sein, wenn Sie ein benutzerdefiniertes Avatar-Symbol festlegen möchten. Standardmäßig werden der Name "Besitzer" und das standardmäßige Android-Benutzer-Symbol oder basierend auf Ihrem Google-Konto angezeigt.
+    </string>
+
+    <!-- Brightness percentage -->
+    <string name="brightness_percent_title">Helligkeitsprozent</string>
+    <string name="brightness_percent_summary">Helligkeitsprozenttext anzeigen</string>
+
+    <!-- Ambient Ticker -->
+    <string name="pulse_on_new_tracks_title">Musik-Ticker</string>
+    <string name="pulse_on_new_tracks_summary">Musik-Ticker auf dem Ambient Display während des Titelwechsels anzeigen</string>
+
+    <!-- QS Bluetooth Dialog -->
+    <string name="qs_bt_show_dialog_title">Bluetooth-Kachel-Dialog</string>
+    <string name="qs_bt_show_dialog_summary">Bluetooth-Dialog anzeigen oder Bluetooth-Status durch Antippen der Bluetooth-Kachel umschalten</string>
+
+    <!-- Clock size -->
+    <string name="statusbar_clock_size_title">Uhrgröße (Statusleiste)</string>
+    <string name="qs_clock_size_title">Uhrgröße (QS)</string>
+
+    <!-- Clock opacity -->
+    <string name="clock_text_opacity_title">Uhrtext-Deckkraft</string>
+    <string name="clock_text_opacity_summary">Transparenz des Uhrtextes anpassen</string>
+    
+    <!-- Clock color -->
+    <string name="use_accent_color_title">Akzentfarbe für Uhr verwenden</string>
+    <string name="use_accent_color_summary">System-Akzentfarbe statt Weiß für Uhrtext verwenden</string>
+
+    <string name="keybox_data_title">Keybox XML laden</string>
+    <string name="keybox_data_summary">Keybox-XML-Datei auswählen und laden</string>
+    <string name="keybox_delete_title">Keybox-Daten löschen</string>
+    <string name="keybox_delete_summary">Gespeicherte Keybox-Daten entfernen</string>
+    <string name="ongoing_progress_settings_title">Aktions-Chip in Statusleiste</string>
+    <string name="ongoing_progress_settings_summary">Optionen für den Aktions-Chip in der Statusleiste</string>
+    <string name="compact_progress_mode_title">Kompakter Fortschrittsindikator</string>
+    <string name="compact_progress_mode_summary">Kompakten kreisförmigen Indikator für laufende Aktionen verwenden</string>
+    <string name="progress_bar_opacity_title">Fortschrittsbalken-Transparenz</string>
+    <string name="progress_bar_opacity_summary">Transparenz des Fortschrittsbalken-Chips anpassen</string>
+    <string name="show_media_progress_title">Medienfortschritt anzeigen</string>
+    <string name="show_media_progress_summary">Wiedergabefortschritt in der Statusleiste anzeigen</string>
+    <string name="progress_footer_text">
+        "Der Fortschrittsbalken in der Statusleiste bietet Echtzeit-Updates für Medienwiedergabe und aktive Downloads/Uploads.
+
+        - 🎵 Medienfortschritt:
+        • Zeigt den Wiedergabefortschritt von Musik und Videos an.
+        • Einmal tippen: Steuerung öffnen (Vorheriger/Nächster Titel).
+        • Doppelt tippen: Play/Pause umschalten.
+        • Nach links wischen: Vorheriger Titel.
+        • Nach rechts wischen: Nächster Titel.
+        • Lang drücken: Medien-App öffnen.
+
+        - 📥 Download/Upload-Fortschritt:
+        • Zeigt Fortschritt aktiver Downloads/Uploads an.
+        • Wird automatisch ausgeblendet, wenn keine Übertragungen aktiv sind.
+        • Einmal tippen: Verantwortliche App öffnen.
+
+        Der Fortschrittsbalken wechselt dynamisch zwischen Medien- und Download-Status, sodass Sie immer die relevantesten Informationen auf einen Blick sehen."
+    </string>
+    <!-- Revamped QS -->
+    <string name="revamped_qs_title">QS-Panel überarbeitet</string>
+    <string name="revamped_qs_summary">Erhalte das überarbeitete QPR2-Quicksettings-Panel auf Kosten aller verfügbaren älteren QS-Anpassungen und mit möglicher Verlangsamung der QS</string>
+</resources>
