@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- Oval preview size -->
+    <dimen name="oval_notification_size">26dp</dimen>
+    <dimen name="color_picker_preview_height">48dp</dimen>
+
+    <!-- Picker UI -->
+    <dimen name="item_spacing">10dp</dimen>
+    <dimen name="item_extra_spacing">75dp</dimen>
+    <dimen name="stroke_width_active">3dp</dimen>
+</resources>
